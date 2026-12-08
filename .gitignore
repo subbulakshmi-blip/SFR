@@ -1,0 +1,6 @@
+outputs/
+data/*.csv
+blockchain/build/*
+!blockchain/build/.gitkeep
+__pycache__/
+.venv/
